@@ -1,9 +1,8 @@
 from questions import get_selected_questions
-from player import Player
 from scoring import calculate_score
 
 
-def run_game(selected_category, selected_difficulty):
+def run_game(player,selected_category, selected_difficulty):
     selected_questions = get_selected_questions(selected_category, selected_difficulty)
     if not selected_questions:
        raise ValueError("No questions found for the selected category and difficulty.")
@@ -19,6 +18,6 @@ def run_game(selected_category, selected_difficulty):
             print(f"You got the correct answer and earned {points_earned} points!")
         else:
             print("Your answer was incorrect: " + question.correct_answer)
-            
-    print(game_score)
+    player.record_game(game_score, False)     
+    print(f"Final score: {game_score}")
     

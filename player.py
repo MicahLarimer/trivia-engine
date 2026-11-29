@@ -16,17 +16,3 @@ class Player:
             self.wins += 1
         
         self.average_score = self.total_points / self.games_played
-        
-        
-player1 = Player("P001", "Micah")
-
-player1.record_game(100, True)
-
-try:
-    player1.record_game(-50, False)
-except ValueError as error:
-    print(error)
-
-print("Games Played:", player1.games_played)
-print("Total Points:", player1.total_points)
-print("Wins:", player1.wins)

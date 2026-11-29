@@ -14,5 +14,3 @@ def calculate_score(difficulty, correct):
         return 30
     else:
         return 0
-    
-

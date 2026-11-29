@@ -20,9 +20,63 @@ def handle_menu_choice(choice):
     elif choice == "3":
         print("Goodbye!")
         
+def get_category_choice():
+    print("1. History")
+    print("2. Literature")
+    print("3. Philosophy")
+    print("4. Science")
+    print("5. Geography")
+    print("6. Space & Astronomy")
+    print("7. All Categories")
+    
+    categories = {
+    "1": "History",
+    "2": "Literature",
+    "3": "Philosophy",
+    "4": "Science",
+    "5": "Geography",
+    "6": "Space & Astronomy",
+    "7": "All"
+}
+    while True:
+        choice = input("Enter your selection: ")
+        if choice in categories:
+            return categories[choice]
+        else:
+            print("Invalid choice. Enter a number between (1-7)")
+            
+def get_difficulty_choice():
+    print("1. Easy")
+    print("2. Medium")
+    print("3. Hard")
+    print("4. Mixed")
+    
+    difficulties = {
+        "1" : "Easy",
+        "2" : "Medium",
+        "3" : "Hard", 
+        "4" : "Mixed"
+    }
+    
+    while True:
+        choice = input("Enter your selection: ")
+        if choice in difficulties:
+            return difficulties[choice]
+        else:
+            print("Invalid choice. Enter a number between (1-4)")
+            
+def get_player_name():
+    while True:
+        name = input("Enter your name: ").strip()
+        if name:
+            break
+        else:
+            print("Enter a valid name.")
+    return name
+        
+
 def run_menu():
     display_main_menu()
     choice = get_menu_choice()
     handle_menu_choice(choice)
-    
-run_menu()
+        
