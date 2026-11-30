@@ -1,3 +1,5 @@
+from player import Player
+
 def display_main_menu():
     print("=== TRIVIA ENGINE ===")
     print("1. Start Game")
@@ -74,7 +76,31 @@ def get_player_name():
             print("Enter a valid name.")
     return name
         
+def get_player_count():
+    print("2 Players")
+    print("3 Players")
+    print("4 Players")
+    player_count = {
+        "2" : 2,
+        "3" : 3,
+        "4" : 4
+    }
+    while True:
+        choice = input("Enter your selection: ")
+        if choice in player_count:
+            return player_count[choice]
+        else:
+            print("Invalid choice. Enter a number between (2-4)")
 
+def get_players(player_count):
+    players = []
+    for player in range(player_count):
+        player_name = get_player_name()
+        player_id = "P00" + str(player + 1)
+        new_player = Player(player_id, player_name)
+        players.append(new_player)
+    return players
+    
 def run_menu():
     display_main_menu()
     choice = get_menu_choice()
