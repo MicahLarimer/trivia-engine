@@ -1,4 +1,5 @@
 from player import Player
+from storage import load_players
 
 def display_main_menu():
     print("=== TRIVIA ENGINE ===")
@@ -93,12 +94,27 @@ def get_player_count():
             print("Invalid choice. Enter a number between (2-4)")
 
 def get_players(player_count):
+    saved_players = load_players()
+    next_player_number = max(
+    (int(saved_player.player_id[1:]) for saved_player in saved_players),
+    default=0
+) + 1
     players = []
     for player in range(player_count):
         player_name = get_player_name()
-        player_id = "P00" + str(player + 1)
-        new_player = Player(player_id, player_name)
-        players.append(new_player)
+        existing_player_found = False
+        
+        for saved_player in saved_players:
+            if saved_player.name.lower() == player_name.lower():
+                players.append(saved_player)
+                existing_player_found = True
+                
+        if not existing_player_found:
+            player_id = "P" + str(next_player_number).zfill(3)
+            new_player = Player(player_id, player_name)
+            players.append(new_player)
+            next_player_number += 1
+            
     return players
     
 def run_menu():
