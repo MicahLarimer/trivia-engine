@@ -26,171 +26,219 @@ class Question:
 
 question_bank = {
     "HIST001": Question(
-        question_id="HIST001",
-        category="History",
-        difficulty="Easy",
-        prompt="Who was the first Roman emperor?",
-        choices={
+        "HIST001", "History", "Easy",
+        "Who was the first Roman emperor?",
+        {
             "A": "Julius Caesar",
             "B": "Augustus",
             "C": "Nero",
             "D": "Marcus Aurelius"
         },
-        correct_answer="B"
+        "B"
     ),
 
     "LIT001": Question(
-        question_id="LIT001",
-        category="Literature",
-        difficulty="Medium",
-        prompt="Who wrote the Divine Comedy?",
-        choices={
+        "LIT001", "Literature", "Medium",
+        "Who wrote the Divine Comedy?",
+        {
             "A": "Geoffrey Chaucer",
             "B": "John Milton",
             "C": "Dante Alighieri",
             "D": "William Shakespeare"
         },
-        correct_answer="C"
+        "C"
     ),
 
     "SPACE001": Question(
-        question_id="SPACE001",
-        category="Space & Astronomy",
-        difficulty="Medium",
-        prompt="Which planet is known as the Red Planet?",
-        choices={
+        "SPACE001", "Space & Astronomy", "Medium",
+        "Which planet is known as the Red Planet?",
+        {
             "A": "Venus",
             "B": "Jupiter",
             "C": "Mercury",
             "D": "Mars"
         },
-        correct_answer="D"
+        "D"
     ),
 
     "HIST002": Question(
-        question_id="HIST002",
-        category="History",
-        difficulty="Easy",
-        prompt="In what year did the Battle of Hastings take place?",
-        choices={
+        "HIST002", "History", "Easy",
+        "In what year did the Battle of Hastings take place?",
+        {
             "A": "1066",
             "B": "1215",
             "C": "1415",
             "D": "1485"
         },
-        correct_answer="A"
+        "A"
     ),
 
     "LIT002": Question(
-        question_id="LIT002",
-        category="Literature",
-        difficulty="Easy",
-        prompt="Who wrote the novel Frankenstein?",
-        choices={
+        "LIT002", "Literature", "Easy",
+        "Who wrote the novel Frankenstein?",
+        {
             "A": "Jane Austen",
             "B": "Mary Shelley",
             "C": "Charlotte Brontë",
             "D": "George Eliot"
         },
-        correct_answer="B"
+        "B"
     ),
 
     "PHIL001": Question(
-        question_id="PHIL001",
-        category="Philosophy",
-        difficulty="Medium",
-        prompt="Which ancient Greek philosopher wrote The Republic?",
-        choices={
+        "PHIL001", "Philosophy", "Medium",
+        "Which ancient Greek philosopher wrote The Republic?",
+        {
             "A": "Aristotle",
             "B": "Socrates",
             "C": "Plato",
             "D": "Epicurus"
         },
-        correct_answer="C"
+        "C"
     ),
 
     "PHIL002": Question(
-        question_id="PHIL002",
-        category="Philosophy",
-        difficulty="Hard",
-        prompt="Which philosopher developed the concept of the categorical imperative?",
-        choices={
+        "PHIL002", "Philosophy", "Hard",
+        "Which philosopher developed the concept of the categorical imperative?",
+        {
             "A": "Friedrich Nietzsche",
             "B": "David Hume",
             "C": "John Locke",
             "D": "Immanuel Kant"
         },
-        correct_answer="D"
+        "D"
     ),
 
     "SCI001": Question(
-        question_id="SCI001",
-        category="Science",
-        difficulty="Easy",
-        prompt="What process allows plants to convert sunlight into chemical energy?",
-        choices={
+        "SCI001", "Science", "Easy",
+        "What process allows plants to convert sunlight into chemical energy?",
+        {
             "A": "Photosynthesis",
             "B": "Respiration",
             "C": "Fermentation",
             "D": "Transpiration"
         },
-        correct_answer="A"
+        "A"
     ),
 
     "SCI002": Question(
-        question_id="SCI002",
-        category="Science",
-        difficulty="Medium",
-        prompt="What is the SI unit used to measure force?",
-        choices={
+        "SCI002", "Science", "Medium",
+        "What is the SI unit used to measure force?",
+        {
             "A": "Joule",
             "B": "Newton",
             "C": "Watt",
             "D": "Pascal"
         },
-        correct_answer="B"
+        "B"
     ),
 
     "GEO001": Question(
-        question_id="GEO001",
-        category="Geography",
-        difficulty="Easy",
-        prompt="Which country has the largest land area in the world?",
-        choices={
+        "GEO001", "Geography", "Easy",
+        "Which country has the largest land area in the world?",
+        {
             "A": "Canada",
             "B": "China",
             "C": "Russia",
             "D": "United States"
         },
-        correct_answer="C"
+        "C"
     ),
 
     "GEO002": Question(
-        question_id="GEO002",
-        category="Geography",
-        difficulty="Medium",
-        prompt="Which body of water separates Alaska from eastern Russia?",
-        choices={
+        "GEO002", "Geography", "Medium",
+        "Which body of water separates Alaska from eastern Russia?",
+        {
             "A": "Strait of Gibraltar",
             "B": "Strait of Malacca",
             "C": "Bosporus Strait",
             "D": "Bering Strait"
         },
-        correct_answer="D"
+        "D"
     ),
 
     "SPACE002": Question(
-        question_id="SPACE002",
-        category="Space & Astronomy",
-        difficulty="Hard",
-        prompt="What is the name of the boundary surrounding a black hole beyond which nothing, including light, can escape?",
-        choices={
+        "SPACE002", "Space & Astronomy", "Hard",
+        "What is the name of the boundary surrounding a black hole beyond which nothing, including light, can escape?",
+        {
             "A": "Event horizon",
             "B": "Accretion disk",
             "C": "Singularity",
             "D": "Photon sphere"
         },
-        correct_answer="A"
+        "A"
+    ),
+
+    "SPACE003": Question(
+        "SPACE003", "Space & Astronomy", "Easy",
+        "Which planet is the largest in our solar system?",
+        {
+            "A": "Saturn",
+            "B": "Jupiter",
+            "C": "Neptune",
+            "D": "Earth"
+        },
+        "B"
+    ),
+
+    "SPACE004": Question(
+        "SPACE004", "Space & Astronomy", "Easy",
+        "What is the name of the galaxy that contains our solar system?",
+        {
+            "A": "Andromeda",
+            "B": "Whirlpool Galaxy",
+            "C": "Milky Way",
+            "D": "Sombrero Galaxy"
+        },
+        "C"
+    ),
+
+    "SPACE005": Question(
+        "SPACE005", "Space & Astronomy", "Medium",
+        "What are the two natural moons of Mars called?",
+        {
+            "A": "Europa and Ganymede",
+            "B": "Titan and Enceladus",
+            "C": "Phobos and Deimos",
+            "D": "Triton and Charon"
+        },
+        "C"
+    ),
+
+    "SPACE006": Question(
+        "SPACE006", "Space & Astronomy", "Medium",
+        "What type of galaxy is the Milky Way?",
+        {
+            "A": "Elliptical",
+            "B": "Barred spiral",
+            "C": "Irregular",
+            "D": "Lenticular"
+        },
+        "B"
+    ),
+
+    "SPACE007": Question(
+        "SPACE007", "Space & Astronomy", "Hard",
+        "Which planet has an axial tilt of approximately 98 degrees?",
+        {
+            "A": "Neptune",
+            "B": "Saturn",
+            "C": "Uranus",
+            "D": "Venus"
+        },
+        "C"
+    ),
+
+    "SPACE008": Question(
+        "SPACE008", "Space & Astronomy", "Hard",
+        "Which planet has a rotation period longer than its orbital period around the Sun?",
+        {
+            "A": "Mercury",
+            "B": "Venus",
+            "C": "Mars",
+            "D": "Jupiter"
+        },
+        "B"
     )
 }
 
